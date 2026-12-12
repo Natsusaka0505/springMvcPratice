@@ -229,7 +229,7 @@ const MyNavbar = ({ user, setUser, islogin, setIslogin }) => {
             </NavLink>
           </NavItem>
           <NavItem>
-            <NavLink href="https://github.com/zero4835/springMvcPratice">
+            <NavLink href="https://github.com/Natsusaka0505/springMvcPratice">
               GitHub
             </NavLink>
           </NavItem>
